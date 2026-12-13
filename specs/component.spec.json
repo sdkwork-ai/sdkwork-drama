@@ -70,6 +70,11 @@
       "file": "IAM_SPEC.md",
       "path": "../../sdkwork-specs/IAM_SPEC.md",
       "purpose": "Dual-token app-api protection."
+    },
+    {
+      "file": "CERTIFICATE_SPEC.md",
+      "path": "../sdkwork-specs/CERTIFICATE_SPEC.md",
+      "purpose": "Certificate inventory, wildcard coverage key, issuance, renewal, and TLS serving rules."
     }
   ],
   "contracts": {
