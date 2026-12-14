@@ -32,6 +32,8 @@ function resolveDevRuntimeDocument(profileId: string): string {
 export default defineConfig(({ mode }) => {
   const runtimeProfile = resolveViteRuntimeProfile(mode, process.env);
   return {
+    // React must resolve to one instance: a second copy makes every hook in it read a null dispatcher.
+    resolve: { dedupe: ['react', 'react-dom'] },
     base: './',
     plugins: [
       createSdkworkCredentialEntryBootstrapVitePlugin({
