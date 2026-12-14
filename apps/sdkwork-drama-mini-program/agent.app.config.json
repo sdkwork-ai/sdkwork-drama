@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "kind": "agent.app",
+  "app": {
+    "key": "sdkwork-drama-mini-program",
+    "name": "sdkwork-drama-mini-program",
+    "displayName": "SDKWork Drama Mini Program",
+    "description": "Short-drama (短剧) video creation application: episode authoring, media assets, publishing, and playback.",
+    "vendor": "SDKWork",
+    "officialWebsiteUrl": "https://drama.sdkwork.com",
+    "appType": "APP_UNIAPP",
+    "versionSource": "package.json"
+  },
+  "backend": {
+    "appId": "sdkwork-drama",
+    "platform": "MP_WEIXIN",
+    "organizationId": "0",
+    "tenantId": "100001",
+    "accessTokenPermissionScope": [
+      "iam:self"
+    ]
+  },
+  "runtime": {
+    "family": "mini-program",
+    "framework": "mp-weixin",
+    "runtimes": [
+      "MP_WEIXIN"
+    ],
+    "deliveryModes": [
+      "WEB_URL"
+    ],
+    "defaultPlatform": "MP_WEIXIN",
+    "defaultArchitecture": "universal",
+    "supportedDeploymentProfiles": [
+      "standalone",
+      "cloud"
+    ],
+    "defaultDeploymentProfile": "standalone"
+  },
+  "publish": {
+    "status": "DRAFT",
+    "installSkill": false,
+    "platforms": [
+      "MP_WEIXIN"
+    ],
+    "installPlatforms": [
+      "MP_WEIXIN"
+    ]
+  }
+}

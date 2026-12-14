@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "kind": "agent.app",
+  "app": {
+    "key": "sdkwork-drama-h5",
+    "name": "sdkwork-drama-h5",
+    "displayName": "SDKWork Drama H5",
+    "description": "Short-drama (短剧) video creation application: episode authoring, media assets, publishing, and playback.",
+    "vendor": "SDKWork",
+    "officialWebsiteUrl": "https://drama.sdkwork.com",
+    "appType": "APP_REACT",
+    "versionSource": "package.json"
+  },
+  "backend": {
+    "appId": "sdkwork-drama",
+    "platform": "H5",
+    "organizationId": "0",
+    "tenantId": "100001",
+    "accessTokenPermissionScope": [
+      "iam:self"
+    ]
+  },
+  "runtime": {
+    "family": "mobile",
+    "framework": "react-h5",
+    "runtimes": [
+      "H5"
+    ],
+    "deliveryModes": [
+      "WEB_URL"
+    ],
+    "defaultPlatform": "H5",
+    "defaultArchitecture": "universal",
+    "supportedDeploymentProfiles": [
+      "standalone",
+      "cloud"
+    ],
+    "defaultDeploymentProfile": "standalone"
+  },
+  "publish": {
+    "status": "DRAFT",
+    "installSkill": false,
+    "platforms": [
+      "H5"
+    ],
+    "installPlatforms": [
+      "H5"
+    ]
+  }
+}

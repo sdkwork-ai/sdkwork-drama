@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.oem.surface-config-set",
+  "oem": {
+    "key": "birdcoder",
+    "domain": "birdcoder.com",
+    "bindingSha256": "543f7f2df1845ac2921d4ee7653bbc2ea3ce8d5df29281ea13414aa47b7d05b8",
+    "bindingPath": "etc/oem/birdcoder/oem.json"
+  },
+  "files": [
+    {
+      "file": "birdcoder.com.sdkwork-drama-flutter-mobile.cloud.demo.json",
+      "format": "flutter",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "flutter-android",
+      "sha256": "151ae20b8a44de400ef37b2149d0ce5977ef48082deb048c5a1047c85a07c2a7",
+      "surfaceId": "sdkwork-drama-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-flutter-mobile.cloud.development.json",
+      "format": "flutter",
+      "profileId": "cloud.development",
+      "runtimeTarget": "flutter-android",
+      "sha256": "d1c4c1a502999c950a542d58b8fc45e11415612d952439874eab8bedfdacddfd",
+      "surfaceId": "sdkwork-drama-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-flutter-mobile.cloud.production.json",
+      "format": "flutter",
+      "profileId": "cloud.production",
+      "runtimeTarget": "flutter-android",
+      "sha256": "87026960b8b7335b3592d62b79819fd533569a1a3794fb06acd295f2e690fff0",
+      "surfaceId": "sdkwork-drama-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-flutter-mobile.cloud.staging.json",
+      "format": "flutter",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "flutter-android",
+      "sha256": "0a5cd66d1e10a0edf1b46b8a2067a246538a3079ef7bd6865b3d1add3a31a449",
+      "surfaceId": "sdkwork-drama-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-flutter-mobile.cloud.test.json",
+      "format": "flutter",
+      "profileId": "cloud.test",
+      "runtimeTarget": "flutter-android",
+      "sha256": "a72b74282a9063287098ecf577bb0c395533a947a18dda7c5b3db864d2260bd3",
+      "surfaceId": "sdkwork-drama-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-flutter-mobile.standalone.demo.json",
+      "format": "flutter",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "flutter-android",
+      "sha256": "663ce2ce471baf9e035d249b0e6557d568a6e8f9142fda789d59bb735bfe1c6f",
+      "surfaceId": "sdkwork-drama-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-flutter-mobile.standalone.development.json",
+      "format": "flutter",
+      "profileId": "standalone.development",
+      "runtimeTarget": "flutter-android",
+      "sha256": "ed76c40e1f7e6f24c6036ba23e24cffd5c54acfec83f35d5bde1a804320cdf9b",
+      "surfaceId": "sdkwork-drama-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-flutter-mobile.standalone.production.json",
+      "format": "flutter",
+      "profileId": "standalone.production",
+      "runtimeTarget": "flutter-android",
+      "sha256": "da95d0cbd646ba9011bbc2bfc8dbfcdf5702d4b89e84504af264d5f1cc3c6617",
+      "surfaceId": "sdkwork-drama-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-flutter-mobile.standalone.staging.json",
+      "format": "flutter",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "flutter-android",
+      "sha256": "157bdd116a7ecebec7b3d52159fb81eac92b16b12ba7b842d88742652b342c52",
+      "surfaceId": "sdkwork-drama-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-flutter-mobile.standalone.test.json",
+      "format": "flutter",
+      "profileId": "standalone.test",
+      "runtimeTarget": "flutter-android",
+      "sha256": "fac0bec875e91cb5793afd002292397f4d1b293c3e13c5bd1b4f27eba7d45d68",
+      "surfaceId": "sdkwork-drama-flutter-mobile"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-h5.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "eb57ed4eceaa599b6ca21a12f26b830176223c6ab01870b8a6dc6da73af2ec9a",
+      "surfaceId": "sdkwork-drama-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-h5.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "527b0d1f7564d5e260017af65267c51932eee4da76872d495d09f2da9d4040f1",
+      "surfaceId": "sdkwork-drama-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-h5.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "4d4c840afe3e1df79a02e28f3996e55fe5f1430af708270b2b7cc92f0683228c",
+      "surfaceId": "sdkwork-drama-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-h5.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "d24b266ecbf8f1e63f073c3b22f872c7df7f7f59823b9c2dbb77ca19c2088e00",
+      "surfaceId": "sdkwork-drama-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-h5.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "bf4f8470ee9fd48b1244e4d22018c1412cbb79bd8af1d5dc3886da305a82901f",
+      "surfaceId": "sdkwork-drama-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-h5.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "46448ad8a3514d5fdcd532d96074d7b7ac298774e54f8d7303273add21ae187b",
+      "surfaceId": "sdkwork-drama-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-h5.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "7c5b3d12587a0803b9e4614ca1255c10c09ee803b8dc4f97196f1524cddf1ab5",
+      "surfaceId": "sdkwork-drama-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-h5.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "c0d0e7c98bfda8713e667a25ecb2747a1f466a86bef8788d6684d7d5af200b8b",
+      "surfaceId": "sdkwork-drama-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-h5.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "cd12446b4eb91349cbbf0fdc28a3f05b0992c620811be2ac7d034f81aec546a5",
+      "surfaceId": "sdkwork-drama-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-h5.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "d3fea6fafe189a40d116ec7dc57336213f61e147001463b3f87c00bc1d1e22df",
+      "surfaceId": "sdkwork-drama-h5"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-mini-program.cloud.demo.json",
+      "format": "mini-program",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "mini-program",
+      "sha256": "f96228648c9c4adb26f08db77d6b602900f60ddc997db7bad192a867694d310e",
+      "surfaceId": "sdkwork-drama-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-mini-program.cloud.development.json",
+      "format": "mini-program",
+      "profileId": "cloud.development",
+      "runtimeTarget": "mini-program",
+      "sha256": "888fbacbfa3b2da1812db1008480e587d737bcb8773181edcf77bf94984fa0b2",
+      "surfaceId": "sdkwork-drama-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-mini-program.cloud.production.json",
+      "format": "mini-program",
+      "profileId": "cloud.production",
+      "runtimeTarget": "mini-program",
+      "sha256": "1b7f55aec7a56982e63d6e02d2775bdb26634c94480372d91f7807bf9e64fd44",
+      "surfaceId": "sdkwork-drama-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-mini-program.cloud.staging.json",
+      "format": "mini-program",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "mini-program",
+      "sha256": "4370dc1694ab814f39a3f810a1fcb7b2491da36685a5825391995bf3f2df91a3",
+      "surfaceId": "sdkwork-drama-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-mini-program.cloud.test.json",
+      "format": "mini-program",
+      "profileId": "cloud.test",
+      "runtimeTarget": "mini-program",
+      "sha256": "b9380ca6445d7f05c43259e61eb47ebf765f4599efda406e245455685136d0ee",
+      "surfaceId": "sdkwork-drama-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-mini-program.standalone.demo.json",
+      "format": "mini-program",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "mini-program",
+      "sha256": "3dda6c0149c9f8cd28876bb2e39021ec8a73e1a639602706a9320f1b2b9692e5",
+      "surfaceId": "sdkwork-drama-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-mini-program.standalone.development.json",
+      "format": "mini-program",
+      "profileId": "standalone.development",
+      "runtimeTarget": "mini-program",
+      "sha256": "ad99eeef975af08a6e20e96e20c55a49a58f74041872d0deaabf66275d912ab4",
+      "surfaceId": "sdkwork-drama-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-mini-program.standalone.production.json",
+      "format": "mini-program",
+      "profileId": "standalone.production",
+      "runtimeTarget": "mini-program",
+      "sha256": "74bf897a7e1652e20a4bc31388a19ee2189fdb9bcc8efaa8f5aaff835afd9506",
+      "surfaceId": "sdkwork-drama-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-mini-program.standalone.staging.json",
+      "format": "mini-program",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "mini-program",
+      "sha256": "f0665593ff41c49cd76395bc186a7fa15f5e1cd7790a1044d9ff811d21ed41be",
+      "surfaceId": "sdkwork-drama-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-mini-program.standalone.test.json",
+      "format": "mini-program",
+      "profileId": "standalone.test",
+      "runtimeTarget": "mini-program",
+      "sha256": "bde80be19ab7a8d7fe2172c98f295bb7a1c6ebc01ec00d164575c1e8cdc42c0c",
+      "surfaceId": "sdkwork-drama-mini-program"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-pc.cloud.demo.env",
+      "format": "vite",
+      "profileId": "cloud.demo",
+      "runtimeTarget": "browser",
+      "sha256": "fdf578573591fe963582c2917dfa79232a882a0f1ac46c8be7a78096edaadaa6",
+      "surfaceId": "sdkwork-drama-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-pc.cloud.development.env",
+      "format": "vite",
+      "profileId": "cloud.development",
+      "runtimeTarget": "browser",
+      "sha256": "a93c7f88a1b1ede7c22dc0023ad138a647623673558af289bc7723966b264abf",
+      "surfaceId": "sdkwork-drama-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-pc.cloud.production.env",
+      "format": "vite",
+      "profileId": "cloud.production",
+      "runtimeTarget": "browser",
+      "sha256": "ca4902433faf7d4b698eb04e4c4551eb9fc610b4527284f894a709fef88eea31",
+      "surfaceId": "sdkwork-drama-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-pc.cloud.staging.env",
+      "format": "vite",
+      "profileId": "cloud.staging",
+      "runtimeTarget": "browser",
+      "sha256": "26854ed64caf5776ea446141e5d3748df7e1f88645c71c027404b54399881761",
+      "surfaceId": "sdkwork-drama-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-pc.cloud.test.env",
+      "format": "vite",
+      "profileId": "cloud.test",
+      "runtimeTarget": "browser",
+      "sha256": "c7161e2c4dea2ff15cbb84eb5bfa7d6aa675f3eff2718384bea031499821f8a8",
+      "surfaceId": "sdkwork-drama-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-pc.standalone.demo.env",
+      "format": "vite",
+      "profileId": "standalone.demo",
+      "runtimeTarget": "browser",
+      "sha256": "47c1206a40e403a219cfafad52b11b8bfb59381d37b2648298e70c8a2d4089d2",
+      "surfaceId": "sdkwork-drama-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-pc.standalone.development.env",
+      "format": "vite",
+      "profileId": "standalone.development",
+      "runtimeTarget": "browser",
+      "sha256": "03b3dad9f1ee8c094d248fdb1292c1042b68d076b77f117a94bb44640e16c614",
+      "surfaceId": "sdkwork-drama-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-pc.standalone.production.env",
+      "format": "vite",
+      "profileId": "standalone.production",
+      "runtimeTarget": "browser",
+      "sha256": "95f57b65a27bf198e23c15d6dd4749e3e8756a7e8039c6a2635b694cab6d8ae4",
+      "surfaceId": "sdkwork-drama-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-pc.standalone.staging.env",
+      "format": "vite",
+      "profileId": "standalone.staging",
+      "runtimeTarget": "browser",
+      "sha256": "b979cb994b3266f93d9c45ca3c22e042054fbe593bf941044273a53c07f92ce4",
+      "surfaceId": "sdkwork-drama-pc"
+    },
+    {
+      "file": "birdcoder.com.sdkwork-drama-pc.standalone.test.env",
+      "format": "vite",
+      "profileId": "standalone.test",
+      "runtimeTarget": "browser",
+      "sha256": "550bf421a8f904012dd82f83f716b73c5b15a47d2ea2c436404687ef0021c754",
+      "surfaceId": "sdkwork-drama-pc"
+    }
+  ]
+}
