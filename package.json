@@ -6,7 +6,9 @@
   "packageManager": "pnpm@10.33.0",
   "pnpm": {
     "overrides": {
-      "@sdkwork/sdk-common": "workspace:*"
+      "@sdkwork/sdk-common": "workspace:*",
+      "react": "19.3.1",
+      "react-dom": "19.3.1"
     }
   },
   "scripts": {
