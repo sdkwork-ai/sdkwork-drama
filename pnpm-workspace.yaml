@@ -7,5 +7,6 @@ packages:
   - "../sdkwork-iam/sdks/sdkwork-iam-app-sdk/sdkwork-iam-app-sdk-typescript"
   - "../sdkwork-iam/apps/sdkwork-iam-common/packages/sdkwork-iam-credential-entry"
 overrides:
+  "@sdkwork/sdk-common": workspace:*
   react: 19.3.1
   react-dom: 19.3.1
