@@ -65,3 +65,8 @@ ALTER TABLE IF EXISTS media_assets RENAME TO drama_media_assets;
 ALTER INDEX IF EXISTS episodes_tenant_id_id_idx RENAME TO drama_episodes_tenant_id_id_idx;
 ALTER INDEX IF EXISTS episodes_tenant_status_idx RENAME TO drama_episodes_tenant_status_idx;
 ALTER INDEX IF EXISTS media_assets_tenant_episode_idx RENAME TO drama_media_assets_tenant_episode_idx;
+
+-- Reference/FK and tenant-scope supporting indexes (DATABASE_SPEC.md section 10.1,
+-- DB180; baseline parity with 0003_drama_reference_indexes).
+CREATE INDEX IF NOT EXISTS idx_media_assets_episode_id
+    ON media_assets (episode_id);
