@@ -75,20 +75,20 @@
   },
   "surfaces": {
     "sdkwork-drama-flutter-mobile": {
-      "deployApplicationId": "390912803306737664",
-      "deployApplicationUuid": "ddb0f4f0-575b-4064-853f-0f3227916949"
+      "deployApplicationId": "396339323416350720",
+      "deployApplicationUuid": "f0696e03-1b2b-4d67-be21-f7939259f6b1"
     },
     "sdkwork-drama-h5": {
-      "deployApplicationId": "390912805059956736",
-      "deployApplicationUuid": "d8d0e3ed-a135-4a62-8e95-b03a06740e08"
+      "deployApplicationId": "396339446141685760",
+      "deployApplicationUuid": "a6236946-71e6-4f02-827a-b1c7d38aa8be"
     },
     "sdkwork-drama-mini-program": {
-      "deployApplicationId": "390912805089316864",
-      "deployApplicationUuid": "a2f4408c-97a8-4591-aa33-67019bfba798"
+      "deployApplicationId": "396339513552539648",
+      "deployApplicationUuid": "668b3e18-af85-4fae-8063-6b6b5f530aed"
     },
     "sdkwork-drama-pc": {
-      "deployApplicationId": "390912806825758720",
-      "deployApplicationUuid": "1df23ff6-30a0-43c7-9c52-46f9cf59d3cb"
+      "deployApplicationId": "396339755467411456",
+      "deployApplicationUuid": "35c0fe93-d3e1-4fb8-ba66-835edb83bb82"
     }
   },
   "tokens": {
@@ -98,7 +98,7 @@
     "ownershipScope": "TENANT"
   },
   "repository": {
-    "deployApplicationId": "390912803340292096",
-    "deployApplicationUuid": "435f3494-0aa3-417f-8b15-c1bea8e2ddcb"
+    "deployApplicationId": "396339444627542016",
+    "deployApplicationUuid": "666312ea-b31b-4c78-96b2-278bcddb7c4e"
   }
 }
