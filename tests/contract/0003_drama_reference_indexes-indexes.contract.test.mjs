@@ -13,5 +13,17 @@ for (const name of expected) {
   assert.ok(baseline.includes(`CREATE INDEX IF NOT EXISTS ${name}`), `baseline missing ${name}`);
   assert.ok(up.includes(`CREATE INDEX CONCURRENTLY IF NOT EXISTS ${name}`), `up missing ${name}`);
   assert.ok(down.includes(`DROP INDEX CONCURRENTLY IF EXISTS ${name}`), `down missing ${name}`);
+  assert.ok(
+    baseline.includes(`ON drama_media_assets (episode_id)`),
+    'baseline index must target the prefixed drama_media_assets table',
+  );
+  assert.ok(
+    up.includes(`ON drama_media_assets (episode_id)`),
+    'migration index must target the prefixed drama_media_assets table',
+  );
+  assert.ok(
+    !/\bON\s+media_assets\b/.test(up),
+    'migration index must not target the pre-prefix media_assets table',
+  );
 }
 process.stdout.write('0003_drama_reference_indexes-indexes.contract.test.mjs passed (' + expected.length + ' indexes)\n');

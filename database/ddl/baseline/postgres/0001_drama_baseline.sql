@@ -69,4 +69,4 @@ ALTER INDEX IF EXISTS media_assets_tenant_episode_idx RENAME TO drama_media_asse
 -- Reference/FK and tenant-scope supporting indexes (DATABASE_SPEC.md section 10.1,
 -- DB180; baseline parity with 0003_drama_reference_indexes).
 CREATE INDEX IF NOT EXISTS idx_media_assets_episode_id
-    ON media_assets (episode_id);
+    ON drama_media_assets (episode_id);

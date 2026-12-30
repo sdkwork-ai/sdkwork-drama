@@ -22,6 +22,16 @@
       "lock": "access-exclusive-rename",
       "lock_timeout": "2s",
       "statement_timeout": "30s"
+    },
+    "0003_drama_reference_indexes.up.sql": {
+      "engine": "postgres",
+      "reversible": "true",
+      "rollback": "down-migration",
+      "transactional": "false",
+      "lock": "share-update-exclusive",
+      "lock_timeout": "5s",
+      "statement_timeout": "60min",
+      "correctionReason": "The migration header describes its lock as share-update-exclusive with an explanatory parenthetical; the sidecar records the canonical share-update-exclusive lock category for the concurrent CREATE INDEX CONCURRENTLY build."
     }
   }
 }
