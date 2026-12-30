@@ -54,8 +54,8 @@
 
 ### 3.2 数据模型（`database/migrations/postgres/`）
 
-- `episodes`：`id`、`tenant_id`、`title`、`synopsis`、`status`、时间戳。
-- `media_assets`：`episode_id`、`kind`（cover/video/audio/subtitle）、`drive_uri`、文件名/类型/大小/状态。
+- `drama_episodes`：`id`、`tenant_id`、`title`、`synopsis`、`status`、时间戳。
+- `drama_media_assets`：`episode_id`、`kind`（cover/video/audio/subtitle）、`drive_uri`、文件名/类型/大小/状态。
 - 无 `series`、`seasons`、`genres`、`cast`、`viewer_progress`、`favorites`、`history`、`comments`、`ad_events`、`play_sessions` 等表。
 
 ### 3.3 客户端（`apps/sdkwork-drama-pc`、`apps/sdkwork-drama-h5`）
