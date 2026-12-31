@@ -73,3 +73,11 @@ Both roots consume the generated SDK families through app-owned composition and 
 - Contract authority: `apis/open-api/drama/drama-app-api.openapi.json` (sdkwork-v3 wire protocol; envelope `{code: 0, data, traceId}`, problem+json failures).
 - Consumers import the composed facade `@sdkwork/drama-app-sdk` (`sdks/sdkwork-drama-app-sdk/sdkwork-drama-app-sdk-typescript/src/index.ts`), never the generated transport.
 - Contract changes require human review before SDK regeneration (`AGENTS.md` Human Review Rules).
+
+<!-- sdkwork:open-source:start -->
+## License
+
+This repository is licensed under `AGPL-3.0-or-later`; see [LICENSE](LICENSE). When a `COMMERCIAL-LICENSE.md` file is present, it governs commercial licensing terms.
+
+SDK integration documentation starts at [sdks/README.md](sdks/README.md). Family-level agent guides live at `sdks/<family>/AGENTS.md` with machine-readable capability indexes at `sdks/<family>/sdk-capabilities.json`.
+<!-- sdkwork:open-source:end -->

@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdkwork.sdk.capabilities",
+  "templateVersion": "1",
+  "sourceFingerprint": "sha256:db7495f361e97464110a1c8ed99ad17b8d3e51fbd29f5f41aa5ee7e009476d10",
+  "generatedBy": "sdkwork-specs/tools/sync-sdk-docs.mjs",
+  "sdkFamily": "sdkwork-drama-app-sdk",
+  "sdkName": "sdkwork-drama-app-sdk",
+  "title": "SDKWork Drama App SDK",
+  "sdkOwner": "sdkwork-drama",
+  "apiAuthority": "sdkwork-drama-app-api",
+  "apiPrefix": "/app/v3/api",
+  "surface": "app-api",
+  "protocol": "http-openapi",
+  "authModes": [
+    "anonymous",
+    "dual-token"
+  ],
+  "primaryClient": "@sdkwork/drama-app-sdk",
+  "packageName": "@sdkwork/drama-app-sdk",
+  "languages": [
+    {
+      "language": "typescript",
+      "packageName": "@sdkwork/drama-app-sdk",
+      "transportPackageName": "sdkwork-drama-app-sdk-generated-typescript",
+      "workspace": "sdkwork-drama-app-sdk-typescript",
+      "generatedOutput": "sdkwork-drama-app-sdk-typescript/generated/server-openapi",
+      "generatedReadme": "sdkwork-drama-app-sdk-typescript/generated/server-openapi/README.md",
+      "install": "npm install @sdkwork/drama-app-sdk",
+      "status": "materialized",
+      "version": null
+    }
+  ],
+  "resources": [
+    {
+      "name": "episode.episodes",
+      "tag": "episode",
+      "operations": [
+        {
+          "operationId": "episodes.list",
+          "callPath": "episode.episodes.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/episodes",
+          "auth": "dual-token",
+          "summary": "List episodes with cursor pagination."
+        },
+        {
+          "operationId": "episodes.create",
+          "callPath": "episode.episodes.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/episodes",
+          "auth": "dual-token",
+          "summary": "Create a draft episode."
+        },
+        {
+          "operationId": "episodes.retrieve",
+          "callPath": "episode.episodes.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/episodes/{episodeId}",
+          "auth": "dual-token",
+          "summary": "Retrieve one episode under the caller tenant."
+        },
+        {
+          "operationId": "episodes.update",
+          "callPath": "episode.episodes.update",
+          "action": "update",
+          "httpMethod": "PATCH",
+          "path": "/app/v3/api/episodes/{episodeId}",
+          "auth": "dual-token",
+          "summary": "Patch draft metadata of one episode."
+        },
+        {
+          "operationId": "episodes.delete",
+          "callPath": "episode.episodes.delete",
+          "action": "delete",
+          "httpMethod": "DELETE",
+          "path": "/app/v3/api/episodes/{episodeId}",
+          "auth": "dual-token",
+          "summary": "Delete one episode."
+        },
+        {
+          "operationId": "episodes.publish",
+          "callPath": "episode.episodes.publish",
+          "action": "publish",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/episodes/{episodeId}/publish",
+          "auth": "dual-token",
+          "summary": "Publish a draft episode."
+        }
+      ]
+    },
+    {
+      "name": "media.episodeAssets",
+      "tag": "media",
+      "operations": [
+        {
+          "operationId": "episodeAssets.list",
+          "callPath": "media.episodeAssets.list",
+          "action": "list",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/episodes/{episodeId}/assets",
+          "auth": "dual-token",
+          "summary": "List media assets attached to an episode."
+        },
+        {
+          "operationId": "episodeAssets.create",
+          "callPath": "media.episodeAssets.create",
+          "action": "create",
+          "httpMethod": "POST",
+          "path": "/app/v3/api/episodes/{episodeId}/assets",
+          "auth": "dual-token",
+          "summary": "Upload a media asset for an episode through SDKWork Drive."
+        }
+      ]
+    },
+    {
+      "name": "system.systemHealth",
+      "tag": "system",
+      "operations": [
+        {
+          "operationId": "systemHealth.retrieve",
+          "callPath": "system.systemHealth.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/system/health",
+          "auth": "anonymous",
+          "summary": "Liveness probe."
+        }
+      ]
+    },
+    {
+      "name": "system.systemReady",
+      "tag": "system",
+      "operations": [
+        {
+          "operationId": "systemReady.retrieve",
+          "callPath": "system.systemReady.retrieve",
+          "action": "retrieve",
+          "httpMethod": "GET",
+          "path": "/app/v3/api/system/ready",
+          "auth": "anonymous",
+          "summary": "Readiness probe."
+        }
+      ]
+    }
+  ],
+  "dependencies": [],
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "capabilities": "sdk-capabilities.json",
+    "skill": "skills/drama-app-sdk-integration/SKILL.md",
+    "repoIndex": "sdks/README.md",
+    "generatedReadmes": [
+      "sdkwork-drama-app-sdk-typescript/generated/server-openapi/README.md"
+    ]
+  },
+  "regenerate": {
+    "generate": null,
+    "syncDocs": "node ../sdkwork-specs/tools/sync-sdk-docs.mjs --repo .",
+    "checkDocs": "node ../sdkwork-specs/tools/check-sdk-docs-standard.mjs --repo .",
+    "verify": [
+      "node sdks/sdkwork-drama-app-sdk/sdkwork-drama-app-sdk-typescript/generated/server-openapi/bin/publish-core.mjs --language typescript --project-dir sdks/sdkwork-drama-app-sdk/sdkwork-drama-app-sdk-typescript/generated/server-openapi --action check",
+      "pnpm --filter @sdkwork/drama-app-sdk-generated-typescript run build",
+      "node ../sdkwork-specs/tools/check-app-sdk-consumer-imports.mjs --workspace .."
+    ]
+  },
+  "constraints": [
+    "no-raw-http-for-missing-methods",
+    "no-generated-output-edits",
+    "no-local-dto-forks",
+    "no-manual-auth-headers",
+    "no-tenant-selector-parameters",
+    "no-client-generated-trace-id",
+    "no-dependency-api-regeneration",
+    "no-backend-sdk-outside-backend-admin",
+    "no-hardcoded-credentials"
+  ]
+}
