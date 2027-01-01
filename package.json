@@ -5,6 +5,7 @@
   "type": "module",
   "packageManager": "pnpm@12.29.0",
   "scripts": {
+    "prod": "node ../sdkwork-specs/tools/oem-browser-online-dev.mjs --root . --deployment-profile cloud --environment production",
     "sdk:build": "pnpm --filter @sdkwork/drama-app-sdk-generated-typescript run build",
     "sdk:check": "node sdks/sdkwork-drama-app-sdk/sdkwork-drama-app-sdk-typescript/generated/server-openapi/bin/publish-core.mjs --language typescript --project-dir sdks/sdkwork-drama-app-sdk/sdkwork-drama-app-sdk-typescript/generated/server-openapi --action check",
     "db:validate": "node ../sdkwork-specs/tools/check-database-framework-standard.mjs --root .",
